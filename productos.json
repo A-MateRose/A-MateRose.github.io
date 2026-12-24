@@ -1,0 +1,33 @@
+[
+ {
+  "name": "Vestido",
+  "price": 45,
+  "stock": 2,
+  "cat": "Vestidos",
+  "vars": [
+   {
+    "t": "S - Verde",
+    "n": 0
+   },
+   {
+    "t": "L - Rojo",
+    "n": 1
+   },
+   {
+    "t": "M - Azul",
+    "n": 1
+   }
+  ],
+  "size": "S - Verde, L - Rojo, M - Azul",
+  "desc": "",
+  "photo": "my1drfrz9veqgy",
+  "photos": [
+   "my1drfrz9veqgy",
+   "my1drg1wf6ax94"
+  ],
+  "sold": 1,
+  "created": 1798105791240,
+  "id": "my1drg20i8yss",
+  "card": "my1drfrz9veqgy|Vestido|45|L - Rojo, M - Azul"
+ }
+]
